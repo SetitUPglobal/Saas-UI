@@ -1,0 +1,1077 @@
+Absolutely. Based on your screenshot, I’d interpret your preference as classic enterprise software, but cleaned up into a modern banking-core interface—not a flashy fintech dashboard. The UI should feel trustworthy, dense enough for operational work, highly consistent, and restrained.
+
+UI/UX Design System Prompt — Minimalist Banking Core System
+Design Direction
+
+Design a complete enterprise-grade Banking Core System UI for administrators, bank employees, operations teams, tellers, supervisors, and authorized back-office users.
+
+The visual direction should be inspired by the provided reference screenshot: structured, practical, information-dense, restrained, and highly usable, but modernize it significantly.
+
+The interface must feel like a serious banking/financial operations system—not a consumer fintech app.
+
+Core visual principles
+Minimalist
+Professional
+Modern but conservative
+Trustworthy
+Extremely clean
+Functional over decorative
+Information-dense without feeling cluttered
+White-first interface
+Strong hierarchy
+Excellent readability
+Consistent spacing
+Precise alignment
+Subtle borders
+No unnecessary gradients
+No excessive rounded cards
+No glassmorphism
+No decorative illustrations
+No excessive shadows
+No neon colors
+No visually distracting animations
+
+The design should communicate:
+
+Security + Stability + Accuracy + Control + Professionalism
+
+1. Color System
+
+Use ONLY TWO PRIMARY COLORS throughout the entire product.
+
+Color 1 — Primary
+
+Use a deep professional navy/blue as the primary brand and interaction color.
+
+Suggested:
+
+#173A5E
+
+Use it for:
+
+Primary buttons
+Active navigation
+Selected menu items
+Links
+Focus indicators
+Important headings when appropriate
+Tabs
+Form controls
+Icons requiring emphasis
+Table actions
+Selected states
+Color 2 — Neutral
+
+Use white as the dominant background.
+
+#FFFFFF
+
+The interface should be overwhelmingly white.
+
+Supporting neutrals
+
+Neutral grayscale values are allowed strictly for hierarchy and accessibility:
+
+Primary text: near-black
+Secondary text: dark gray
+Muted text: medium gray
+Borders: very light gray
+Disabled elements: light gray
+Page backgrounds: extremely subtle off-white if necessary
+
+Do NOT introduce additional accent colors such as purple, green, orange, pink, cyan, or decorative blue variations.
+
+For semantic states such as success, warning, error, and information, maintain the same restrained two-color visual language wherever possible. Semantic meaning should primarily be communicated through icons, labels, typography, positioning, and subtle tonal differences, rather than introducing a rainbow of colors.
+
+2. Overall Layout
+
+Create a consistent enterprise application shell.
+
+Desktop-first structure
+
+Use:
+
+Fixed left navigation
+Top application bar
+Main content area
+Optional contextual toolbar
+Breadcrumb navigation
+Page title
+Content sections
+Footer/status information when necessary
+
+The interface should resemble a sophisticated modernized version of the provided administrator interface.
+
+Avoid oversized dashboard cards.
+
+Prioritize:
+
+Navigation → Page title → Context → Actions → Data → Details
+
+3. Navigation
+
+Create a compact, professional sidebar.
+
+Example structure:
+
+CORE BANKING
+
+Dashboard
+
+Customer Management
+  Customers
+  Customer Search
+  Customer Profiles
+
+Accounts
+  Account Search
+  Savings Accounts
+  Current Accounts
+  Fixed Deposits
+
+Transactions
+  Transactions
+  Transfers
+  Payments
+  Reversals
+
+Loans
+  Loan Applications
+  Loan Accounts
+  Repayments
+
+Operations
+  Cash Management
+  Teller Operations
+  Branch Operations
+
+Reports
+  Daily Reports
+  Transaction Reports
+  Audit Reports
+
+Administration
+  Users
+  Roles & Permissions
+  System Settings
+  Branch Settings
+
+
+Navigation requirements:
+
+Clear hierarchy
+Compact vertical spacing
+Expandable sections
+Active item clearly identifiable
+Selected item uses the primary navy color
+Avoid excessive icons
+Icons should be simple line icons
+Text should remain the primary navigation signal
+Sidebar should not dominate the screen
+
+The navigation should feel similar in structural clarity to the screenshot but substantially more polished.
+
+4. Typography
+
+Use a modern, highly readable sans-serif typeface.
+
+Preferred choices:
+
+Inter
+IBM Plex Sans
+Source Sans 3
+Roboto
+
+Use one font family throughout the application.
+
+Hierarchy
+
+Page title:
+
+24–28px
+Semi-bold
+Strong contrast
+
+Section title:
+
+16–18px
+Semi-bold
+
+Body:
+
+14–15px
+
+Labels:
+
+13–14px
+Medium weight
+
+Table text:
+
+13–14px
+
+Helper text:
+
+12–13px
+
+Avoid extremely large typography.
+
+This is an operational banking system, not a marketing website.
+
+5. Spacing System
+
+Use a consistent spacing scale based around 4px/8px increments.
+
+Examples:
+
+4px — micro spacing
+8px — tight spacing
+12px — control spacing
+16px — standard spacing
+24px — section spacing
+32px — major section spacing
+
+Maintain generous enough whitespace to improve readability while keeping the application operationally dense.
+
+6. Buttons
+
+Buttons should be simple rectangular controls with subtle corner rounding.
+
+Avoid pill-shaped buttons.
+
+Primary button
+
+Example:
+
+Save Customer
+
+Navy background
+White text
+Medium weight
+Compact height
+4–6px border radius
+Secondary button
+
+Example:
+
+Cancel
+
+White background
+Navy text
+Thin neutral border
+Destructive action
+
+Do not introduce a bright red design language.
+
+Use restrained styling and reinforce the action through confirmation dialogs and explicit wording.
+
+Examples:
+
+Delete User
+
+Reverse Transaction
+
+Close Account
+
+Buttons must clearly distinguish:
+
+Primary action
+Secondary action
+Tertiary action
+Destructive action
+Disabled action
+7. Form Controls
+
+Design a complete enterprise form system.
+
+Include:
+
+Text input
+Number input
+Currency input
+Password input
+Search input
+Date input
+Date range
+Time input
+Select
+Multi-select
+Combobox
+Autocomplete
+Checkbox
+Radio button
+Toggle
+Textarea
+File upload
+OTP input
+PIN input
+Account number input
+Customer ID input
+Input style
+
+Inputs should be:
+
+White background
+Thin neutral border
+Compact but comfortable height
+Small corner radius
+Clear label above input
+Consistent focus state
+No excessive shadows
+
+Example:
+
+Customer Number
+[ CUST-00012894                         ]
+
+Account Type
+[ Savings Account                    ▼ ]
+
+Address
+[                                      ]
+[                                      ]
+[                                      ]
+
+
+Labels should never depend solely on placeholders.
+
+8. Form Validation
+
+Create a consistent validation system.
+
+Show:
+
+Required indicator
+Inline validation
+Invalid state
+Helper text
+Error explanation
+Validation success where useful
+Field-level messages
+
+Messages should be precise.
+
+Bad:
+
+Invalid input
+
+Better:
+
+Account number must contain 10 digits.
+
+For financial operations, validation must prioritize preventing mistakes before submission.
+
+9. Tables
+
+Tables are one of the most important components of the Banking Core System.
+
+Design highly usable enterprise tables.
+
+Include:
+
+Column headers
+Sort
+Filtering
+Search
+Pagination
+Row selection
+Checkbox selection
+Column alignment
+Sticky header
+Sticky action column when appropriate
+Empty state
+Loading state
+Error state
+Expandable rows
+Row actions
+Export action
+Column visibility controls
+
+Example:
+
+CUSTOMER ACCOUNTS
+
+Search customers                         Filter ▼   Export
+
+┌────────────┬──────────────┬────────────┬───────────┬──────────┐
+│ Account No │ Customer     │ Type       │ Balance   │ Status   │
+├────────────┼──────────────┼────────────┼───────────┼──────────┤
+│ 1000123489 │ John Smith   │ Savings    │ $8,240.00 │ Active   │
+│ 1000123490 │ Jane Smith   │ Current    │ $4,920.00 │ Active   │
+└────────────┴──────────────┴────────────┴───────────┴──────────┘
+
+Showing 1–25 of 1,284                    < 1 2 3 4 ... >
+
+
+Keep tables visually clean.
+
+Do not turn every row into a card.
+
+10. Banking-Specific Data Presentation
+
+Design specialized components for financial information.
+
+Include:
+
+Currency
+$ 125,450.00
+
+Transaction amount
+Debit       $2,500.00
+Credit      $7,500.00
+
+Account balance
+Available Balance
+
+$42,850.00
+
+Account number
+
+Use typography that makes long numbers easy to read.
+
+Example:
+
+0123 4567 8901
+
+Transaction reference
+
+Use a compact monospace treatment where useful.
+
+Example:
+
+TXN-2026-08-18-009284
+
+Status
+
+Use restrained badges:
+
+Active
+Pending
+Completed
+Blocked
+Closed
+Reversed
+
+
+Status should remain visually subtle and professional.
+
+11. Cards
+
+Cards should be used sparingly.
+
+Do not create a dashboard made entirely from floating cards.
+
+Use cards for:
+
+Customer profile
+Account summary
+Loan details
+Transaction summary
+System information
+Important grouped information
+
+Cards should have:
+
+White background
+Thin border
+Minimal/no shadow
+Small radius
+Clear heading
+Consistent padding
+12. Modal / Dialog System
+
+Create a complete modal system.
+
+Include:
+
+Small confirmation modal
+Standard modal
+Large detail modal
+Full-screen workflow modal
+
+Example:
+
+Confirm Transaction
+
+Are you sure you want to transfer
+$25,000.00 from account 1000123489
+to account 1000456721?
+
+[ Cancel ]                 [ Confirm Transfer ]
+
+
+For sensitive banking operations, confirmation dialogs must clearly display:
+
+Amount
+Source
+Destination
+Customer
+Reference
+Important consequences
+
+Never hide critical financial information behind vague confirmation text.
+
+13. Toast Notifications
+
+Create a minimalist toast system.
+
+Examples:
+
+✓ Customer successfully created
+
+✓ Transaction completed successfully
+
+! Please review the highlighted fields
+
+Transaction could not be completed.
+Please try again.
+
+
+Toasts should:
+
+Be compact
+Appear consistently
+Avoid excessive animation
+Not obstruct important information
+Automatically disappear only for non-critical messages
+Remain visible for important operational feedback
+14. Alerts
+
+Create inline alerts for important system messages.
+
+Examples:
+
+System Maintenance
+
+Scheduled maintenance will begin at 22:00.
+
+Account Restricted
+
+This account currently cannot perform transfers.
+
+Verification Required
+
+Additional authorization is required before completing this transaction.
+
+
+Alerts should be visually restrained and highly readable.
+
+15. Confirmation & Authorization
+
+Because this is a Banking Core System, include specialized authorization patterns.
+
+Examples:
+
+Supervisor approval
+Transaction authorization
+Dual authorization
+OTP verification
+PIN verification
+Password confirmation
+Role-based approval
+Transaction review
+Maker-checker workflow
+
+Example:
+
+Authorization Required
+
+Transaction Amount
+$125,000.00
+
+Initiated By
+John Doe
+
+Authorization Level
+Supervisor
+
+[ Enter PIN ]
+
+[ Cancel ]                         [ Authorize ]
+
+
+The UI should communicate security without becoming visually intimidating.
+
+16. Customer Profile
+
+Create a comprehensive customer detail screen.
+
+Example:
+
+Customer / CUST-00012894
+
+John Smith
+Customer ID: CUST-00012894
+Status: Active
+
+Personal Information
+────────────────────────────────
+
+Full Name       John Smith
+Date of Birth   12 Jan 1988
+Phone           +1 XXX XXX XXXX
+Email           customer@example.com
+
+Accounts
+────────────────────────────────
+
+Account Number     Type          Balance       Status
+1000123489         Savings       $8,240.00     Active
+1000456721         Current       $4,920.00     Active
+
+Recent Transactions
+────────────────────────────────
+
+
+Use tabs where appropriate:
+
+Overview
+Personal Information
+Accounts
+Transactions
+Loans
+Documents
+Audit History
+17. Transaction Workflow
+
+Design transactions as a clear multi-step workflow.
+
+Example:
+
+1. Transaction Details
+2. Review
+3. Authorization
+4. Confirmation
+
+
+The user should always know:
+
+Where they are
+What they are doing
+What will happen next
+
+Avoid complicated multi-page workflows unless necessary.
+
+18. Search
+
+Banking systems require extremely powerful search.
+
+Create:
+
+Global search
+Search customer, account, transaction...
+
+Advanced search
+
+Support:
+
+Customer ID
+Account number
+Transaction reference
+Name
+Phone
+Date range
+Amount range
+Branch
+Transaction type
+Status
+
+Search results should be structured and fast to scan.
+
+19. Empty States
+
+Avoid decorative empty-state illustrations.
+
+Use concise operational messaging.
+
+Example:
+
+No transactions found
+
+Try changing your search criteria or date range.
+
+[ Clear Filters ]
+
+20. Loading States
+
+Use subtle skeletons or progress indicators.
+
+Avoid flashy loading animations.
+
+Tables should show:
+
+Loading transactions...
+
+
+Forms should preserve their layout while loading.
+
+Buttons should indicate processing:
+
+Processing...
+
+instead of allowing duplicate submissions.
+
+21. Error Pages
+
+Create:
+
+400
+401
+403
+404
+500
+Session expired
+Network error
+Service unavailable
+
+Keep them minimal.
+
+Example:
+
+Session Expired
+
+Your session has expired for security reasons.
+
+[ Sign In Again ]
+
+22. Login Screen
+
+The login page should be extremely simple.
+
+White background.
+
+Centered authentication panel.
+
+Example:
+
+BANKING CORE
+
+Administrator Login
+
+Username
+[                           ]
+
+Password
+[                           ]
+
+[ Sign In ]
+
+Forgot password?
+
+
+Do not use a huge marketing hero section.
+
+Do not use decorative banking photographs.
+
+The experience should feel secure and institutional.
+
+23. Dashboard
+
+The dashboard should prioritize operational information.
+
+Do NOT create a generic SaaS dashboard.
+
+Include information such as:
+
+Good morning, Administrator
+
+Today's Operations
+
+Transactions
+1,284
+
+Total Processed
+$8.42M
+
+Pending Authorization
+24
+
+Exceptions
+7
+
+Recent Transactions
+────────────────────────
+
+System Status
+────────────────────────
+
+Branch Operations
+────────────────────────
+
+
+Use compact information blocks rather than oversized colorful cards.
+
+24. Audit Trail
+
+Create a dedicated audit component.
+
+Example:
+
+Audit History
+
+18 Aug 2026  11:42
+User: admin01
+Action: Updated customer information
+Reference: AUD-009821
+
+18 Aug 2026  11:37
+User: teller02
+Action: Created transaction
+Reference: TXN-009820
+
+
+Audit information should be highly readable and immutable-looking.
+
+25. Data Density
+
+This system should support professional users who work with large amounts of information.
+
+Therefore:
+
+Avoid oversized controls
+Avoid excessive whitespace
+Avoid giant cards
+Avoid unnecessary decorative elements
+Keep table rows reasonably compact
+Maintain strong alignment
+Keep related information visually grouped
+
+The UI should feel efficient.
+
+26. Responsive Behavior
+
+Primary target:
+
+Desktop / large enterprise monitors
+
+Also support:
+
+Laptop
+Tablet
+Smaller desktop resolutions
+
+For narrow screens:
+
+Collapse sidebar
+Convert tables to horizontally scrollable data regions
+Preserve important columns
+Move secondary actions into menus
+Maintain accessibility
+Never randomly hide financial information
+27. Icons
+
+Use a single consistent icon library.
+
+Icons should be:
+
+Simple
+Thin/medium stroke
+Monochrome
+Functional
+
+Do not use icons merely for decoration.
+
+Examples:
+
+Search
+Filter
+Download
+Upload
+Edit
+Delete
+More
+Chevron
+Calendar
+Lock
+User
+Account
+Transaction
+Settings
+28. Tables + Forms + Navigation Must Feel Like One System
+
+Every component must share:
+
+Same border language
+Same radius
+Same typography
+Same spacing
+Same interaction states
+Same navy primary color
+Same white foundation
+
+Do not design components independently.
+
+The entire system should feel like one coherent product.
+
+29. Interaction Design
+
+Keep interactions predictable.
+
+Use:
+
+Hover states
+Focus states
+Active states
+Disabled states
+Loading states
+Validation states
+Confirmation states
+
+Animations should be extremely subtle.
+
+Prefer:
+
+100–200ms transitions
+Opacity changes
+Small positional changes
+
+Avoid:
+
+Bouncy animations
+Large transitions
+Parallax
+Excessive motion
+30. Accessibility
+
+Design for enterprise accessibility.
+
+Requirements:
+
+Strong text contrast
+Keyboard navigation
+Visible focus state
+Proper form labels
+Clear error messages
+Accessible tables
+Accessible dialogs
+Logical tab order
+Screen-reader-friendly controls
+Do not rely solely on color to communicate status
+31. Security-Oriented UX
+
+Because this is a core banking application, prioritize safe interaction.
+
+For sensitive operations:
+
+Clearly identify the action
+Show affected accounts
+Show amounts
+Show customer identity
+Show transaction reference
+Require confirmation
+Prevent accidental duplicate submission
+Show processing state
+Clearly communicate success/failure
+Provide audit/reference information
+
+Never use ambiguous actions such as:
+
+Proceed
+
+Prefer:
+
+Authorize $125,000 Transfer
+
+32. Component Library
+
+The final design system must provide a reusable component library containing at minimum:
+
+Layout
+App shell
+Sidebar
+Header
+Breadcrumb
+Page header
+Section
+Toolbar
+Split layout
+Tabs
+Forms
+Input
+Password input
+Number input
+Currency input
+Search
+Select
+Combobox
+Date picker
+Date range
+Checkbox
+Radio
+Toggle
+Textarea
+File upload
+OTP
+PIN
+Data
+Table
+Pagination
+Sort
+Filter
+Search
+Data grid
+Status badge
+Key/value list
+Timeline
+Audit log
+Feedback
+Toast
+Alert
+Modal
+Confirmation dialog
+Tooltip
+Popover
+Loading
+Skeleton
+Empty state
+Error state
+Banking
+Account summary
+Customer profile
+Transaction detail
+Transaction review
+Authorization dialog
+Balance display
+Currency display
+Account number display
+Approval workflow
+Audit trail
+33. Visual Rules — Strict
+
+Follow these rules throughout the entire design:
+
+White must dominate the interface.
+Use only navy/blue as the primary color.
+Use grayscale neutrals for supporting hierarchy.
+Do not introduce colorful gradients.
+Do not use glassmorphism.
+Do not use excessive shadows.
+Do not use giant rounded cards.
+Do not use pill-shaped UI everywhere.
+Do not create a flashy fintech aesthetic.
+Do not use decorative illustrations unless absolutely necessary.
+Do not use oversized typography.
+Do not create unnecessary dashboard cards.
+Keep controls compact and professional.
+Prioritize tables and operational workflows.
+Maintain consistent alignment.
+Maintain consistent spacing.
+Keep financial data extremely readable.
+Make important actions explicit.
+Make destructive actions deliberate.
+Every screen must feel like part of the same banking platform.
+34. Overall Design Goal
+
+The final product should feel like:
+
+A modernized enterprise banking core system that has evolved from a traditional administrator application into a clean, highly usable, professional digital banking operations platform.
+
+It should retain the structured, practical, administrative character of the provided reference while removing its dated visual language.
+
+Think:
+
+Traditional banking software discipline + modern enterprise UX + minimalist visual design.
+
+The result should be:
+
+White, restrained, precise, trustworthy, compact, modern, professional, and built for serious financial operations.
